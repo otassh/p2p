@@ -18,7 +18,7 @@
     "express-rate-limit": "^8.7.6",
     "grammy": "^1.48.0",
     "pg": "^8.23.1",
-    "teleproto": "^1.236.0",
+    "teleproto": "^1.237.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {
